@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix MOBILINK – TrustRide",
+  "description": "Intelligent ride-sharing reliability platform with smart backup matching, daily group fallback, reliability scoring, safety tools, and real-time speech-to-speech translation.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
